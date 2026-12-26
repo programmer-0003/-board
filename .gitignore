@@ -1,0 +1,121 @@
+# ==========================================
+# 1. Environment variables and local secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.env
+config.local.*
+settings.local.*
+
+# ==========================================
+# 2. Private keys, certificates and credentials
+# ==========================================
+*.pem
+*.key
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.jks
+*.keystore
+
+id_rsa
+id_ed25519
+id_ecdsa
+
+.ssh/
+.gnupg/
+.aws/
+.kube/
+
+secrets/
+credentials/
+vault/
+
+# ==========================================
+# 3. Local application data and databases
+# ==========================================
+*.db
+*.db-*
+*.sqlite
+*.sqlite*
+*.sqlite3
+
+/runtime/
+/instance/
+/local-data/
+/private-data/
+
+# ==========================================
+# 4. Logs, backups and generated exports
+# ==========================================
+*.log
+*.log.*
+/logs/
+/backups/
+/exports/
+
+*.bak
+*.old
+*.orig
+
+# ==========================================
+# 5. Cybersecurity lab data and evidence
+# ==========================================
+/captures/
+/evidence/
+/datasets/private/
+
+*.pcap*
+*.cap
+*.har
+*.dmp
+*.mem
+*.core
+*.dump
+*.sql.gz
+
+# ==========================================
+# 6. Virtual machine files
+# ==========================================
+/VMs/
+/virtual-machines/
+
+*.vdi
+*.vmdk
+*.qcow2
+*.ova
+*.ovf
+*.vbox-prev
+
+# ==========================================
+# 7. Development and generated files
+# ==========================================
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+node_modules/
+dist/
+build/
+.cache/
+
+.coverage*
+htmlcov/
+
+# ==========================================
+# 8. Operating system and editor artifacts
+# ==========================================
+.DS_Store
+Thumbs.db
+
+*.swp
+*.swo
+*~
